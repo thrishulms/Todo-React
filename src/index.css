@@ -1,0 +1,15 @@
+body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial; margin:0; padding:20px; background:#f7f7f8; color:#111 }
+.app { max-width:720px; margin:40px auto; background:white; padding:24px; border-radius:8px; box-shadow:0 2px 10px rgba(0,0,0,0.06) }
+
+/* Todo styles */
+.todo-form { display:flex; gap:8px; margin-bottom:16px }
+.todo-input { flex:1; padding:10px 12px; border:1px solid #e3e6ea; border-radius:6px; font-size:14px }
+.btn { background:#2563eb; color:white; border:none; padding:10px 12px; border-radius:6px; cursor:pointer }
+.btn.delete { background:transparent; color:#e11d48; padding:6px 8px; font-size:18px }
+.btn:active { transform:translateY(1px) }
+.todo-list { list-style:none; padding:0; margin:0 }
+.todo-item { display:flex; align-items:center; justify-content:space-between; padding:10px 12px; border-radius:6px; border:1px solid #f0f0f2; margin-bottom:8px }
+.todo-item label { display:flex; gap:10px; align-items:center; cursor:pointer }
+.todo-text { font-size:15px }
+.todo-item.completed .todo-text { text-decoration:line-through; color:#6b7280 }
+.empty { color:#6b7280; padding:8px 12px }
